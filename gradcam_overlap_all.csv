@@ -1,0 +1,241 @@
+model,class,image_idx,correct,centre_overlap
+100% labels,Fetal abdomen,2018,True,1.0
+100% labels,Fetal abdomen,4253,True,1.0
+100% labels,Fetal abdomen,8815,True,1.0
+100% labels,Fetal abdomen,7087,True,1.0
+100% labels,Fetal abdomen,10172,True,1.0
+100% labels,Fetal abdomen,6479,True,1.0
+100% labels,Fetal abdomen,7925,False,0.6397338403041825
+100% labels,Fetal abdomen,7150,True,1.0
+100% labels,Fetal abdomen,11810,True,1.0
+100% labels,Fetal abdomen,12313,True,0.8366147516896856
+100% labels,Fetal abdomen,2337,True,1.0
+100% labels,Fetal abdomen,5920,True,1.0
+100% labels,Fetal abdomen,6548,True,1.0
+100% labels,Fetal abdomen,9668,True,1.0
+100% labels,Fetal abdomen,2420,True,1.0
+100% labels,Fetal abdomen,4794,True,1.0
+100% labels,Fetal abdomen,5645,True,1.0
+100% labels,Fetal abdomen,8888,True,1.0
+100% labels,Fetal abdomen,11772,True,0.9899460063302923
+100% labels,Fetal abdomen,7120,True,1.0
+10% labels,Fetal abdomen,2018,True,0.9436906377204884
+10% labels,Fetal abdomen,4253,True,0.7903170814865326
+10% labels,Fetal abdomen,8815,False,0.9146893678681398
+10% labels,Fetal abdomen,7087,True,1.0
+10% labels,Fetal abdomen,10172,True,1.0
+10% labels,Fetal abdomen,6479,True,1.0
+10% labels,Fetal abdomen,7925,False,0.26906621392190155
+10% labels,Fetal abdomen,7150,True,1.0
+10% labels,Fetal abdomen,11810,True,0.7988476953907816
+10% labels,Fetal abdomen,12313,False,0.9773798303487277
+10% labels,Fetal abdomen,2337,True,1.0
+10% labels,Fetal abdomen,5920,True,1.0
+10% labels,Fetal abdomen,6548,True,1.0
+10% labels,Fetal abdomen,9668,True,1.0
+10% labels,Fetal abdomen,2420,True,0.6867018323153803
+10% labels,Fetal abdomen,4794,True,1.0
+10% labels,Fetal abdomen,5645,True,1.0
+10% labels,Fetal abdomen,8888,True,1.0
+10% labels,Fetal abdomen,11772,True,1.0
+10% labels,Fetal abdomen,7120,True,0.980105424247577
+100% labels,Fetal brain,5435,True,0.9562769525634882
+100% labels,Fetal brain,1963,True,0.6244948542486125
+100% labels,Fetal brain,11885,True,0.7254068846320034
+100% labels,Fetal brain,5781,True,0.8898836168307968
+100% labels,Fetal brain,12057,True,0.9954285714285714
+100% labels,Fetal brain,9296,True,0.944489879370272
+100% labels,Fetal brain,5433,True,1.0
+100% labels,Fetal brain,11352,False,1.0
+100% labels,Fetal brain,11984,True,0.8757807688924079
+100% labels,Fetal brain,6202,True,0.9704651735171056
+100% labels,Fetal brain,6119,True,0.8705722070844687
+100% labels,Fetal brain,7971,True,0.9611749309291843
+100% labels,Fetal brain,4031,True,0.9891762979269859
+100% labels,Fetal brain,8108,True,0.93120187479076
+100% labels,Fetal brain,5765,True,0.9960564549605645
+100% labels,Fetal brain,8262,True,0.9409753645047763
+100% labels,Fetal brain,7049,True,0.7250483669056561
+100% labels,Fetal brain,7585,True,0.9649037879704708
+100% labels,Fetal brain,8259,True,0.9539850804868473
+100% labels,Fetal brain,9257,True,0.9838501291989664
+10% labels,Fetal brain,5435,True,1.0
+10% labels,Fetal brain,1963,True,0.6233017246159818
+10% labels,Fetal brain,11885,True,0.5739000427167877
+10% labels,Fetal brain,5781,True,1.0
+10% labels,Fetal brain,12057,True,0.5696686491079015
+10% labels,Fetal brain,9296,True,0.5351466213344667
+10% labels,Fetal brain,5433,True,0.615202524986849
+10% labels,Fetal brain,11352,False,1.0
+10% labels,Fetal brain,11984,True,1.0
+10% labels,Fetal brain,6202,True,0.90144265104985
+10% labels,Fetal brain,6119,True,0.8266154830454254
+10% labels,Fetal brain,7971,True,0.9924970383045939
+10% labels,Fetal brain,4031,True,1.0
+10% labels,Fetal brain,8108,True,1.0
+10% labels,Fetal brain,5765,True,0.8793402777777778
+10% labels,Fetal brain,8262,True,1.0
+10% labels,Fetal brain,7049,True,1.0
+10% labels,Fetal brain,7585,True,0.883043197936815
+10% labels,Fetal brain,8259,True,0.9944900821478662
+10% labels,Fetal brain,9257,True,1.0
+100% labels,Fetal femur,9973,False,0.364161154539988
+100% labels,Fetal femur,7588,True,0.9068884997081145
+100% labels,Fetal femur,9178,True,0.7465713733822678
+100% labels,Fetal femur,2062,True,0.7918037690696978
+100% labels,Fetal femur,7183,True,1.0
+100% labels,Fetal femur,8817,True,1.0
+100% labels,Fetal femur,9972,True,0.4029099048684947
+100% labels,Fetal femur,6315,True,0.7285902503293807
+100% labels,Fetal femur,4256,True,1.0
+100% labels,Fetal femur,6018,False,0.008605620545919053
+100% labels,Fetal femur,10141,True,0.5690319655406937
+100% labels,Fetal femur,12285,True,0.8674472088647293
+100% labels,Fetal femur,2554,True,0.9555292526208996
+100% labels,Fetal femur,6755,True,0.801743361037908
+100% labels,Fetal femur,6173,False,0.009959160277996704
+100% labels,Fetal femur,6754,True,0.6096491228070176
+100% labels,Fetal femur,12243,True,0.9804305283757339
+100% labels,Fetal femur,5932,True,0.7806226956165506
+100% labels,Fetal femur,5081,True,0.9942414972107252
+100% labels,Fetal femur,9298,True,0.8718825422365245
+10% labels,Fetal femur,9973,True,0.544280919184095
+10% labels,Fetal femur,7588,True,0.7317425885755604
+10% labels,Fetal femur,9178,True,0.6648336541105306
+10% labels,Fetal femur,2062,True,0.5502304147465438
+10% labels,Fetal femur,7183,True,0.9965126416739319
+10% labels,Fetal femur,8817,True,0.32510938259601363
+10% labels,Fetal femur,9972,True,0.04039977477477477
+10% labels,Fetal femur,6315,True,0.45388306379953797
+10% labels,Fetal femur,4256,True,0.009397590361445784
+10% labels,Fetal femur,6018,False,0.33341948823985523
+10% labels,Fetal femur,10141,True,0.6921625793174413
+10% labels,Fetal femur,12285,True,0.8436944937833037
+10% labels,Fetal femur,2554,True,0.828298476633101
+10% labels,Fetal femur,6755,True,0.5569258730364793
+10% labels,Fetal femur,6173,True,1.0
+10% labels,Fetal femur,6754,True,0.6831955922865014
+10% labels,Fetal femur,12243,True,0.7123854566952409
+10% labels,Fetal femur,5932,True,0.7319742489270387
+10% labels,Fetal femur,5081,True,0.16136526090064332
+10% labels,Fetal femur,9298,True,0.5622941000299491
+100% labels,Fetal thorax,11938,True,1.0
+100% labels,Fetal thorax,4800,True,1.0
+100% labels,Fetal thorax,5784,True,1.0
+100% labels,Fetal thorax,12321,True,1.0
+100% labels,Fetal thorax,8894,True,1.0
+100% labels,Fetal thorax,4258,True,1.0
+100% labels,Fetal thorax,9261,True,1.0
+100% labels,Fetal thorax,4297,True,1.0
+100% labels,Fetal thorax,9976,True,1.0
+100% labels,Fetal thorax,5503,True,1.0
+100% labels,Fetal thorax,3386,True,0.7615437629221227
+100% labels,Fetal thorax,5770,True,1.0
+100% labels,Fetal thorax,8130,True,1.0
+100% labels,Fetal thorax,7098,True,1.0
+100% labels,Fetal thorax,5949,True,1.0
+100% labels,Fetal thorax,2555,False,0.023179447556499904
+100% labels,Fetal thorax,11776,True,1.0
+100% labels,Fetal thorax,6564,True,1.0
+100% labels,Fetal thorax,2429,True,1.0
+100% labels,Fetal thorax,4299,True,1.0
+10% labels,Fetal thorax,11938,False,0.8506713514870121
+10% labels,Fetal thorax,4800,True,1.0
+10% labels,Fetal thorax,5784,True,1.0
+10% labels,Fetal thorax,12321,False,0.9273052528866482
+10% labels,Fetal thorax,8894,True,0.996397838703222
+10% labels,Fetal thorax,4258,True,1.0
+10% labels,Fetal thorax,9261,True,1.0
+10% labels,Fetal thorax,4297,True,0.7947810255891575
+10% labels,Fetal thorax,9976,True,1.0
+10% labels,Fetal thorax,5503,True,0.608899552841095
+10% labels,Fetal thorax,3386,True,0.6754102959741899
+10% labels,Fetal thorax,5770,True,1.0
+10% labels,Fetal thorax,8130,True,1.0
+10% labels,Fetal thorax,7098,True,1.0
+10% labels,Fetal thorax,5949,True,1.0
+10% labels,Fetal thorax,2555,False,0.6661464585834334
+10% labels,Fetal thorax,11776,False,0.8797101449275362
+10% labels,Fetal thorax,6564,True,0.9808795411089866
+10% labels,Fetal thorax,2429,True,0.6701452545480187
+10% labels,Fetal thorax,4299,True,0.7462513076833662
+100% labels,Maternal cervix,1745,True,0.04542261765394521
+100% labels,Maternal cervix,11573,True,0.3933766233766234
+100% labels,Maternal cervix,7181,True,0.1599197055871529
+100% labels,Maternal cervix,1287,True,0.2434402332361516
+100% labels,Maternal cervix,4634,True,0.27546675401244675
+100% labels,Maternal cervix,1406,True,0.10545881432205048
+100% labels,Maternal cervix,10925,True,0.28104911288248907
+100% labels,Maternal cervix,7681,True,0.17328082399272948
+100% labels,Maternal cervix,6123,True,0.001460706982179375
+100% labels,Maternal cervix,1548,True,0.17363288052943227
+100% labels,Maternal cervix,12236,True,0.0
+100% labels,Maternal cervix,1524,True,0.12880324543610547
+100% labels,Maternal cervix,7677,True,0.2251676780581284
+100% labels,Maternal cervix,8265,True,0.0
+100% labels,Maternal cervix,1623,True,0.1622198505869797
+100% labels,Maternal cervix,7011,True,0.09030909690903091
+100% labels,Maternal cervix,1389,True,0.011613067891781521
+100% labels,Maternal cervix,1404,True,0.10239471511147812
+100% labels,Maternal cervix,1507,True,0.0029940119760479044
+100% labels,Maternal cervix,1512,True,0.2134090909090909
+10% labels,Maternal cervix,1745,True,0.0
+10% labels,Maternal cervix,11573,True,0.0
+10% labels,Maternal cervix,7181,True,0.488806858775899
+10% labels,Maternal cervix,1287,True,0.13341463414634147
+10% labels,Maternal cervix,4634,True,0.4685908319185059
+10% labels,Maternal cervix,1406,True,0.3235055450365161
+10% labels,Maternal cervix,10925,True,0.6199132988393232
+10% labels,Maternal cervix,7681,True,0.896767307105825
+10% labels,Maternal cervix,6123,True,0.0
+10% labels,Maternal cervix,1548,True,0.0017507002801120449
+10% labels,Maternal cervix,12236,True,0.15869542565385017
+10% labels,Maternal cervix,1524,True,0.10071836974050725
+10% labels,Maternal cervix,7677,True,0.5649711696869851
+10% labels,Maternal cervix,8265,True,0.0
+10% labels,Maternal cervix,1623,True,0.44486071085494716
+10% labels,Maternal cervix,7011,True,0.12585227272727273
+10% labels,Maternal cervix,1389,True,0.36830357142857145
+10% labels,Maternal cervix,1404,True,0.4358554050556466
+10% labels,Maternal cervix,1507,True,0.0
+10% labels,Maternal cervix,1512,True,0.3138770541692027
+100% labels,Other,628,True,0.08769701518388084
+100% labels,Other,713,True,0.011217315743739633
+100% labels,Other,11886,False,0.9336327345309381
+100% labels,Other,4437,True,0.3668842322226039
+100% labels,Other,7695,True,1.0
+100% labels,Other,623,True,0.004553057052592455
+100% labels,Other,6125,True,0.6119925819080981
+100% labels,Other,4153,True,0.4335809806835067
+100% labels,Other,4986,False,0.8922101449275363
+100% labels,Other,9688,True,0.2945009717617469
+100% labels,Other,9679,True,0.06660631143300569
+100% labels,Other,732,True,0.0
+100% labels,Other,11468,True,0.42810557423825535
+100% labels,Other,7960,True,0.037798203036249096
+100% labels,Other,9080,True,0.24215490658443678
+100% labels,Other,1028,True,0.0
+100% labels,Other,8572,True,0.2792859166902805
+100% labels,Other,636,True,0.06587374199451052
+100% labels,Other,235,True,0.0038836490449393676
+100% labels,Other,7963,True,0.7326238776188893
+10% labels,Other,628,True,0.2157254561251086
+10% labels,Other,713,True,0.0
+10% labels,Other,11886,False,0.6290045319581185
+10% labels,Other,4437,True,0.021849745585154144
+10% labels,Other,7695,False,0.76110884631064
+10% labels,Other,623,True,0.011193241816261879
+10% labels,Other,6125,True,0.6185692955069906
+10% labels,Other,4153,True,0.4299549173484722
+10% labels,Other,4986,False,1.0
+10% labels,Other,9688,False,0.36
+10% labels,Other,9679,True,0.3555391976444608
+10% labels,Other,732,True,0.08135860979462875
+10% labels,Other,11468,True,0.2386058981233244
+10% labels,Other,7960,True,0.3103649068322981
+10% labels,Other,9080,True,1.0
+10% labels,Other,1028,True,0.0
+10% labels,Other,8572,False,0.325344212136665
+10% labels,Other,636,True,0.027119837985383463
+10% labels,Other,235,True,0.0
+10% labels,Other,7963,True,1.0

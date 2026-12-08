@@ -1,0 +1,8 @@
+class,10% labels,100% labels,chance (random map)
+Fetal abdomen,0.918,0.973,0.36
+Fetal brain,0.87,0.915,0.36
+Fetal femur,0.571,0.72,0.36
+Fetal thorax,0.89,0.939,0.36
+Maternal cervix,0.272,0.139,0.36
+Other,0.369,0.325,0.36
+ALL,0.648,0.669,0.36
