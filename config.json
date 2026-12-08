@@ -1,0 +1,31 @@
+{
+  "data_dir": "/content/data",
+  "out_dir": "/content/drive/MyDrive/fetal_results",
+  "use_drive": true,
+  "drive_dir": "fetal_results",
+  "cache_dir": "/content/cache_fetal",
+  "model": "efficientnet_b0",
+  "no_pretrained": false,
+  "img_size": 224,
+  "epochs": 15,
+  "min_steps": 500,
+  "batch_size": 64,
+  "lr": 0.0005,
+  "label_smoothing": 0.1,
+  "patience": 5,
+  "fractions": [
+    1.0,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "workers": 2,
+  "cpu_threads": 4,
+  "max_images": 0,
+  "no_resume": false
+}
